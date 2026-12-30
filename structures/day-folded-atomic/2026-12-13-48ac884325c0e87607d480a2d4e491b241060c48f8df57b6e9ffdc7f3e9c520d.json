@@ -1,0 +1,3577 @@
+{
+  "schemaVersion": 1,
+  "sequence": "READTHEFIRSTLINEAFTERTHEMEND",
+  "chain": "A",
+  "atoms": [
+    {
+      "serial": 1,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -6.173,
+        2.83,
+        21.708
+      ],
+      "plddt": 84.88,
+      "occupancy": 1
+    },
+    {
+      "serial": 2,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -5.964,
+        1.491,
+        21.083
+      ],
+      "plddt": 90.8,
+      "occupancy": 1
+    },
+    {
+      "serial": 3,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -6.722,
+        1.327,
+        19.762
+      ],
+      "plddt": 91.26,
+      "occupancy": 1
+    },
+    {
+      "serial": 4,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -6.089,
+        0.913,
+        18.81
+      ],
+      "plddt": 88.67,
+      "occupancy": 1
+    },
+    {
+      "serial": 5,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -6.225,
+        0.32,
+        22.06
+      ],
+      "plddt": 85.51,
+      "occupancy": 1
+    },
+    {
+      "serial": 6,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -5.009,
+        0.093,
+        22.975
+      ],
+      "plddt": 76.89,
+      "occupancy": 1
+    },
+    {
+      "serial": 7,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -5.156,
+        -1.193,
+        23.795
+      ],
+      "plddt": 72.8,
+      "occupancy": 1
+    },
+    {
+      "serial": 8,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NE",
+      "element": "N",
+      "position": [
+        -3.977,
+        -1.427,
+        24.642
+      ],
+      "plddt": 68.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 9,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CZ",
+      "element": "C",
+      "position": [
+        -3.811,
+        -2.424,
+        25.492
+      ],
+      "plddt": 62.16,
+      "occupancy": 1
+    },
+    {
+      "serial": 10,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH1",
+      "element": "N",
+      "position": [
+        -4.731,
+        -3.331,
+        25.67
+      ],
+      "plddt": 62.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 11,
+      "index": 1,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH2",
+      "element": "N",
+      "position": [
+        -2.713,
+        -2.526,
+        26.185
+      ],
+      "plddt": 56.88,
+      "occupancy": 1
+    },
+    {
+      "serial": 12,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -8.004,
+        1.692,
+        19.667
+      ],
+      "plddt": 88.2,
+      "occupancy": 1
+    },
+    {
+      "serial": 13,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -8.723,
+        1.599,
+        18.381
+      ],
+      "plddt": 92.27,
+      "occupancy": 1
+    },
+    {
+      "serial": 14,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -8.191,
+        2.574,
+        17.321
+      ],
+      "plddt": 92.64,
+      "occupancy": 1
+    },
+    {
+      "serial": 15,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -8.052,
+        2.19,
+        16.16
+      ],
+      "plddt": 89.8,
+      "occupancy": 1
+    },
+    {
+      "serial": 16,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -10.219,
+        1.829,
+        18.61
+      ],
+      "plddt": 88.83,
+      "occupancy": 1
+    },
+    {
+      "serial": 17,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -10.843,
+        0.65,
+        19.364
+      ],
+      "plddt": 77.52,
+      "occupancy": 1
+    },
+    {
+      "serial": 18,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -12.317,
+        0.896,
+        19.696
+      ],
+      "plddt": 72.55,
+      "occupancy": 1
+    },
+    {
+      "serial": 19,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        -13.123,
+        -0.028,
+        19.469
+      ],
+      "plddt": 67.31,
+      "occupancy": 1
+    },
+    {
+      "serial": 20,
+      "index": 2,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        -12.593,
+        1.997,
+        20.234
+      ],
+      "plddt": 69.1,
+      "occupancy": 1
+    },
+    {
+      "serial": 21,
+      "index": 3,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -7.805,
+        3.8,
+        17.71
+      ],
+      "plddt": 92.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 22,
+      "index": 3,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -7.218,
+        4.778,
+        16.788
+      ],
+      "plddt": 94.77,
+      "occupancy": 1
+    },
+    {
+      "serial": 23,
+      "index": 3,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -5.926,
+        4.26,
+        16.128
+      ],
+      "plddt": 95.26,
+      "occupancy": 1
+    },
+    {
+      "serial": 24,
+      "index": 3,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -5.78,
+        4.372,
+        14.912
+      ],
+      "plddt": 93.42,
+      "occupancy": 1
+    },
+    {
+      "serial": 25,
+      "index": 3,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -6.985,
+        6.085,
+        17.552
+      ],
+      "plddt": 93.18,
+      "occupancy": 1
+    },
+    {
+      "serial": 26,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -5.058,
+        3.586,
+        16.89
+      ],
+      "plddt": 93.9,
+      "occupancy": 1
+    },
+    {
+      "serial": 27,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -3.793,
+        3.025,
+        16.391
+      ],
+      "plddt": 95.48,
+      "occupancy": 1
+    },
+    {
+      "serial": 28,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -4.037,
+        1.921,
+        15.347
+      ],
+      "plddt": 96,
+      "occupancy": 1
+    },
+    {
+      "serial": 29,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -3.306,
+        1.796,
+        14.365
+      ],
+      "plddt": 94.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 30,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -2.976,
+        2.442,
+        17.564
+      ],
+      "plddt": 93.51,
+      "occupancy": 1
+    },
+    {
+      "serial": 31,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -2.856,
+        3.369,
+        18.775
+      ],
+      "plddt": 83.49,
+      "occupancy": 1
+    },
+    {
+      "serial": 32,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "OD1",
+      "element": "O",
+      "position": [
+        -2.502,
+        4.546,
+        18.596
+      ],
+      "plddt": 79.55,
+      "occupancy": 1
+    },
+    {
+      "serial": 33,
+      "index": 4,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "OD2",
+      "element": "O",
+      "position": [
+        -3.223,
+        2.904,
+        19.885
+      ],
+      "plddt": 80.36,
+      "occupancy": 1
+    },
+    {
+      "serial": 34,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -5.106,
+        1.124,
+        15.516
+      ],
+      "plddt": 94.45,
+      "occupancy": 1
+    },
+    {
+      "serial": 35,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -5.487,
+        0.067,
+        14.568
+      ],
+      "plddt": 95.05,
+      "occupancy": 1
+    },
+    {
+      "serial": 36,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -5.977,
+        0.655,
+        13.244
+      ],
+      "plddt": 94.86,
+      "occupancy": 1
+    },
+    {
+      "serial": 37,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -5.606,
+        0.168,
+        12.18
+      ],
+      "plddt": 94.29,
+      "occupancy": 1
+    },
+    {
+      "serial": 38,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -6.569,
+        -0.844,
+        15.167
+      ],
+      "plddt": 93.75,
+      "occupancy": 1
+    },
+    {
+      "serial": 39,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "OG1",
+      "element": "O",
+      "position": [
+        -6.148,
+        -1.344,
+        16.419
+      ],
+      "plddt": 88.79,
+      "occupancy": 1
+    },
+    {
+      "serial": 40,
+      "index": 5,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        -6.864,
+        -2.055,
+        14.288
+      ],
+      "plddt": 86.03,
+      "occupancy": 1
+    },
+    {
+      "serial": 41,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -6.784,
+        1.715,
+        13.283
+      ],
+      "plddt": 94.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 42,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -7.25,
+        2.391,
+        12.07
+      ],
+      "plddt": 95.52,
+      "occupancy": 1
+    },
+    {
+      "serial": 43,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -6.105,
+        3.062,
+        11.305
+      ],
+      "plddt": 96,
+      "occupancy": 1
+    },
+    {
+      "serial": 44,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -6.061,
+        2.985,
+        10.076
+      ],
+      "plddt": 95.56,
+      "occupancy": 1
+    },
+    {
+      "serial": 45,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -8.326,
+        3.419,
+        12.434
+      ],
+      "plddt": 93.91,
+      "occupancy": 1
+    },
+    {
+      "serial": 46,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -9.659,
+        2.787,
+        12.738
+      ],
+      "plddt": 85.33,
+      "occupancy": 1
+    },
+    {
+      "serial": 47,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "ND1",
+      "element": "N",
+      "position": [
+        -10.495,
+        2.207,
+        11.808
+      ],
+      "plddt": 74.22,
+      "occupancy": 1
+    },
+    {
+      "serial": 48,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CD2",
+      "element": "C",
+      "position": [
+        -10.266,
+        2.678,
+        13.954
+      ],
+      "plddt": 72.56,
+      "occupancy": 1
+    },
+    {
+      "serial": 49,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CE1",
+      "element": "C",
+      "position": [
+        -11.58,
+        1.756,
+        12.452
+      ],
+      "plddt": 73.07,
+      "occupancy": 1
+    },
+    {
+      "serial": 50,
+      "index": 6,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "NE2",
+      "element": "N",
+      "position": [
+        -11.49,
+        2.023,
+        13.763
+      ],
+      "plddt": 75.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 51,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -5.16,
+        3.68,
+        12.005
+      ],
+      "plddt": 95.09,
+      "occupancy": 1
+    },
+    {
+      "serial": 52,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -3.982,
+        4.299,
+        11.397
+      ],
+      "plddt": 95.83,
+      "occupancy": 1
+    },
+    {
+      "serial": 53,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -3.067,
+        3.25,
+        10.756
+      ],
+      "plddt": 95.91,
+      "occupancy": 1
+    },
+    {
+      "serial": 54,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -2.641,
+        3.418,
+        9.612
+      ],
+      "plddt": 94.64,
+      "occupancy": 1
+    },
+    {
+      "serial": 55,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -3.268,
+        5.144,
+        12.455
+      ],
+      "plddt": 95.15,
+      "occupancy": 1
+    },
+    {
+      "serial": 56,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -2.148,
+        5.988,
+        11.833
+      ],
+      "plddt": 86.03,
+      "occupancy": 1
+    },
+    {
+      "serial": 57,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -1.663,
+        7.123,
+        12.745
+      ],
+      "plddt": 80.33,
+      "occupancy": 1
+    },
+    {
+      "serial": 58,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        -0.949,
+        8.003,
+        12.214
+      ],
+      "plddt": 73.76,
+      "occupancy": 1
+    },
+    {
+      "serial": 59,
+      "index": 7,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        -2.044,
+        7.146,
+        13.938
+      ],
+      "plddt": 74.35,
+      "occupancy": 1
+    },
+    {
+      "serial": 60,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -2.857,
+        2.113,
+        11.427
+      ],
+      "plddt": 95.14,
+      "occupancy": 1
+    },
+    {
+      "serial": 61,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -2.108,
+        0.983,
+        10.89
+      ],
+      "plddt": 95.39,
+      "occupancy": 1
+    },
+    {
+      "serial": 62,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -2.74,
+        0.439,
+        9.6
+      ],
+      "plddt": 96.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 63,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -2.058,
+        0.342,
+        8.583
+      ],
+      "plddt": 95.78,
+      "occupancy": 1
+    },
+    {
+      "serial": 64,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -1.993,
+        -0.105,
+        11.965
+      ],
+      "plddt": 94.88,
+      "occupancy": 1
+    },
+    {
+      "serial": 65,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -1.268,
+        -1.34,
+        11.47
+      ],
+      "plddt": 92.74,
+      "occupancy": 1
+    },
+    {
+      "serial": 66,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CD1",
+      "element": "C",
+      "position": [
+        -1.99,
+        -2.468,
+        11.044
+      ],
+      "plddt": 88.59,
+      "occupancy": 1
+    },
+    {
+      "serial": 67,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CD2",
+      "element": "C",
+      "position": [
+        0.132,
+        -1.336,
+        11.376
+      ],
+      "plddt": 88.51,
+      "occupancy": 1
+    },
+    {
+      "serial": 68,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CE1",
+      "element": "C",
+      "position": [
+        -1.315,
+        -3.585,
+        10.526
+      ],
+      "plddt": 85.96,
+      "occupancy": 1
+    },
+    {
+      "serial": 69,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CE2",
+      "element": "C",
+      "position": [
+        0.809,
+        -2.453,
+        10.856
+      ],
+      "plddt": 86.67,
+      "occupancy": 1
+    },
+    {
+      "serial": 70,
+      "index": 8,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CZ",
+      "element": "C",
+      "position": [
+        0.084,
+        -3.575,
+        10.432
+      ],
+      "plddt": 85.08,
+      "occupancy": 1
+    },
+    {
+      "serial": 71,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -4.043,
+        0.152,
+        9.61
+      ],
+      "plddt": 95.05,
+      "occupancy": 1
+    },
+    {
+      "serial": 72,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -4.763,
+        -0.342,
+        8.421
+      ],
+      "plddt": 95.41,
+      "occupancy": 1
+    },
+    {
+      "serial": 73,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -4.63,
+        0.655,
+        7.261
+      ],
+      "plddt": 95.5,
+      "occupancy": 1
+    },
+    {
+      "serial": 74,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -4.341,
+        0.265,
+        6.132
+      ],
+      "plddt": 95.37,
+      "occupancy": 1
+    },
+    {
+      "serial": 75,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -6.244,
+        -0.623,
+        8.765
+      ],
+      "plddt": 95.97,
+      "occupancy": 1
+    },
+    {
+      "serial": 76,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CG1",
+      "element": "C",
+      "position": [
+        -6.355,
+        -1.848,
+        9.707
+      ],
+      "plddt": 94.37,
+      "occupancy": 1
+    },
+    {
+      "serial": 77,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        -7.084,
+        -0.87,
+        7.495
+      ],
+      "plddt": 93.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 78,
+      "index": 9,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CD1",
+      "element": "C",
+      "position": [
+        -7.734,
+        -2.002,
+        10.358
+      ],
+      "plddt": 89.36,
+      "occupancy": 1
+    },
+    {
+      "serial": 79,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -4.811,
+        1.949,
+        7.522
+      ],
+      "plddt": 96.07,
+      "occupancy": 1
+    },
+    {
+      "serial": 80,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -4.689,
+        2.992,
+        6.497
+      ],
+      "plddt": 96.31,
+      "occupancy": 1
+    },
+    {
+      "serial": 81,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -3.284,
+        3.051,
+        5.905
+      ],
+      "plddt": 96.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 82,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -3.153,
+        3.166,
+        4.69
+      ],
+      "plddt": 96.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 83,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -5.116,
+        4.334,
+        7.109
+      ],
+      "plddt": 95.84,
+      "occupancy": 1
+    },
+    {
+      "serial": 84,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -5.22,
+        5.413,
+        6.034
+      ],
+      "plddt": 88.74,
+      "occupancy": 1
+    },
+    {
+      "serial": 85,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -5.684,
+        6.722,
+        6.665
+      ],
+      "plddt": 84.55,
+      "occupancy": 1
+    },
+    {
+      "serial": 86,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NE",
+      "element": "N",
+      "position": [
+        -5.998,
+        7.718,
+        5.634
+      ],
+      "plddt": 75.28,
+      "occupancy": 1
+    },
+    {
+      "serial": 87,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CZ",
+      "element": "C",
+      "position": [
+        -6.458,
+        8.936,
+        5.848
+      ],
+      "plddt": 71.09,
+      "occupancy": 1
+    },
+    {
+      "serial": 88,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH1",
+      "element": "N",
+      "position": [
+        -6.627,
+        9.398,
+        7.059
+      ],
+      "plddt": 66.53,
+      "occupancy": 1
+    },
+    {
+      "serial": 89,
+      "index": 10,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH2",
+      "element": "N",
+      "position": [
+        -6.761,
+        9.709,
+        4.847
+      ],
+      "plddt": 59.82,
+      "occupancy": 1
+    },
+    {
+      "serial": 90,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -2.259,
+        2.947,
+        6.731
+      ],
+      "plddt": 94.69,
+      "occupancy": 1
+    },
+    {
+      "serial": 91,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -0.865,
+        2.919,
+        6.281
+      ],
+      "plddt": 94.65,
+      "occupancy": 1
+    },
+    {
+      "serial": 92,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -0.577,
+        1.695,
+        5.406
+      ],
+      "plddt": 95.4,
+      "occupancy": 1
+    },
+    {
+      "serial": 93,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "O",
+      "element": "O",
+      "position": [
+        0.031,
+        1.834,
+        4.349
+      ],
+      "plddt": 94.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 94,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        0.061,
+        2.947,
+        7.496
+      ],
+      "plddt": 93,
+      "occupancy": 1
+    },
+    {
+      "serial": 95,
+      "index": 11,
+      "aminoAcid": "S",
+      "residueName": "SER",
+      "name": "OG",
+      "element": "O",
+      "position": [
+        1.403,
+        3.08,
+        7.077
+      ],
+      "plddt": 79.04,
+      "occupancy": 1
+    },
+    {
+      "serial": 96,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -1.071,
+        0.52,
+        5.785
+      ],
+      "plddt": 94.96,
+      "occupancy": 1
+    },
+    {
+      "serial": 97,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -0.925,
+        -0.713,
+        4.998
+      ],
+      "plddt": 95.25,
+      "occupancy": 1
+    },
+    {
+      "serial": 98,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -1.568,
+        -0.573,
+        3.617
+      ],
+      "plddt": 95.73,
+      "occupancy": 1
+    },
+    {
+      "serial": 99,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -0.902,
+        -0.828,
+        2.619
+      ],
+      "plddt": 95.43,
+      "occupancy": 1
+    },
+    {
+      "serial": 100,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -1.515,
+        -1.91,
+        5.752
+      ],
+      "plddt": 94.98,
+      "occupancy": 1
+    },
+    {
+      "serial": 101,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "OG1",
+      "element": "O",
+      "position": [
+        -0.875,
+        -2.041,
+        7.002
+      ],
+      "plddt": 90.29,
+      "occupancy": 1
+    },
+    {
+      "serial": 102,
+      "index": 12,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        -1.305,
+        -3.227,
+        5.021
+      ],
+      "plddt": 88.98,
+      "occupancy": 1
+    },
+    {
+      "serial": 103,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -2.801,
+        -0.076,
+        3.533
+      ],
+      "plddt": 95.54,
+      "occupancy": 1
+    },
+    {
+      "serial": 104,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -3.501,
+        0.119,
+        2.256
+      ],
+      "plddt": 95.54,
+      "occupancy": 1
+    },
+    {
+      "serial": 105,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -2.772,
+        1.1,
+        1.324
+      ],
+      "plddt": 95.67,
+      "occupancy": 1
+    },
+    {
+      "serial": 106,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -2.727,
+        0.888,
+        0.113
+      ],
+      "plddt": 95.3,
+      "occupancy": 1
+    },
+    {
+      "serial": 107,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -4.923,
+        0.632,
+        2.533
+      ],
+      "plddt": 95.53,
+      "occupancy": 1
+    },
+    {
+      "serial": 108,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -5.868,
+        -0.401,
+        3.178
+      ],
+      "plddt": 89.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 109,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "CD1",
+      "element": "C",
+      "position": [
+        -7.176,
+        0.284,
+        3.571
+      ],
+      "plddt": 86.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 110,
+      "index": 13,
+      "aminoAcid": "L",
+      "residueName": "LEU",
+      "name": "CD2",
+      "element": "C",
+      "position": [
+        -6.194,
+        -1.554,
+        2.234
+      ],
+      "plddt": 87.49,
+      "occupancy": 1
+    },
+    {
+      "serial": 111,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -2.184,
+        2.167,
+        1.866
+      ],
+      "plddt": 94.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 112,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -1.395,
+        3.122,
+        1.076
+      ],
+      "plddt": 94.17,
+      "occupancy": 1
+    },
+    {
+      "serial": 113,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -0.135,
+        2.446,
+        0.517
+      ],
+      "plddt": 94.22,
+      "occupancy": 1
+    },
+    {
+      "serial": 114,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "O",
+      "element": "O",
+      "position": [
+        0.187,
+        2.634,
+        -0.656
+      ],
+      "plddt": 93.72,
+      "occupancy": 1
+    },
+    {
+      "serial": 115,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -1.062,
+        4.374,
+        1.92
+      ],
+      "plddt": 94.42,
+      "occupancy": 1
+    },
+    {
+      "serial": 116,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CG1",
+      "element": "C",
+      "position": [
+        -2.345,
+        5.198,
+        2.182
+      ],
+      "plddt": 91.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 117,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        -0.011,
+        5.258,
+        1.219
+      ],
+      "plddt": 90.41,
+      "occupancy": 1
+    },
+    {
+      "serial": 118,
+      "index": 14,
+      "aminoAcid": "I",
+      "residueName": "ILE",
+      "name": "CD1",
+      "element": "C",
+      "position": [
+        -2.178,
+        6.271,
+        3.264
+      ],
+      "plddt": 86.97,
+      "occupancy": 1
+    },
+    {
+      "serial": 119,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "N",
+      "element": "N",
+      "position": [
+        0.556,
+        1.646,
+        1.318
+      ],
+      "plddt": 93.5,
+      "occupancy": 1
+    },
+    {
+      "serial": 120,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        1.76,
+        0.94,
+        0.889
+      ],
+      "plddt": 93.9,
+      "occupancy": 1
+    },
+    {
+      "serial": 121,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "C",
+      "element": "C",
+      "position": [
+        1.456,
+        -0.124,
+        -0.179
+      ],
+      "plddt": 93.61,
+      "occupancy": 1
+    },
+    {
+      "serial": 122,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "O",
+      "element": "O",
+      "position": [
+        2.215,
+        -0.248,
+        -1.14
+      ],
+      "plddt": 93.07,
+      "occupancy": 1
+    },
+    {
+      "serial": 123,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        2.433,
+        0.305,
+        2.115
+      ],
+      "plddt": 92.61,
+      "occupancy": 1
+    },
+    {
+      "serial": 124,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        3.078,
+        1.318,
+        3.042
+      ],
+      "plddt": 83.8,
+      "occupancy": 1
+    },
+    {
+      "serial": 125,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "OD1",
+      "element": "O",
+      "position": [
+        3.415,
+        2.434,
+        2.689
+      ],
+      "plddt": 78.82,
+      "occupancy": 1
+    },
+    {
+      "serial": 126,
+      "index": 15,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "ND2",
+      "element": "N",
+      "position": [
+        3.304,
+        0.938,
+        4.279
+      ],
+      "plddt": 76.88,
+      "occupancy": 1
+    },
+    {
+      "serial": 127,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        0.358,
+        -0.86,
+        -0.049
+      ],
+      "plddt": 95.69,
+      "occupancy": 1
+    },
+    {
+      "serial": 128,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -0.101,
+        -1.822,
+        -1.057
+      ],
+      "plddt": 95.73,
+      "occupancy": 1
+    },
+    {
+      "serial": 129,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -0.394,
+        -1.117,
+        -2.386
+      ],
+      "plddt": 96.27,
+      "occupancy": 1
+    },
+    {
+      "serial": 130,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        0.169,
+        -1.491,
+        -3.413
+      ],
+      "plddt": 95.1,
+      "occupancy": 1
+    },
+    {
+      "serial": 131,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -1.346,
+        -2.569,
+        -0.547
+      ],
+      "plddt": 95.25,
+      "occupancy": 1
+    },
+    {
+      "serial": 132,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -0.989,
+        -3.598,
+        0.539
+      ],
+      "plddt": 85.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 133,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -2.213,
+        -4.274,
+        1.183
+      ],
+      "plddt": 81.69,
+      "occupancy": 1
+    },
+    {
+      "serial": 134,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        -2.001,
+        -5.266,
+        1.914
+      ],
+      "plddt": 74.66,
+      "occupancy": 1
+    },
+    {
+      "serial": 135,
+      "index": 16,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        -3.345,
+        -3.767,
+        1.011
+      ],
+      "plddt": 76.37,
+      "occupancy": 1
+    },
+    {
+      "serial": 136,
+      "index": 17,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "N",
+      "element": "N",
+      "position": [
+        -1.175,
+        -0.029,
+        -2.367
+      ],
+      "plddt": 95.04,
+      "occupancy": 1
+    },
+    {
+      "serial": 137,
+      "index": 17,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        -1.483,
+        0.74,
+        -3.572
+      ],
+      "plddt": 95.17,
+      "occupancy": 1
+    },
+    {
+      "serial": 138,
+      "index": 17,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "C",
+      "element": "C",
+      "position": [
+        -0.225,
+        1.313,
+        -4.251
+      ],
+      "plddt": 95.46,
+      "occupancy": 1
+    },
+    {
+      "serial": 139,
+      "index": 17,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "O",
+      "element": "O",
+      "position": [
+        -0.14,
+        1.35,
+        -5.483
+      ],
+      "plddt": 94.14,
+      "occupancy": 1
+    },
+    {
+      "serial": 140,
+      "index": 17,
+      "aminoAcid": "A",
+      "residueName": "ALA",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -2.455,
+        1.864,
+        -3.185
+      ],
+      "plddt": 94.96,
+      "occupancy": 1
+    },
+    {
+      "serial": 141,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "N",
+      "element": "N",
+      "position": [
+        0.768,
+        1.749,
+        -3.474
+      ],
+      "plddt": 95.69,
+      "occupancy": 1
+    },
+    {
+      "serial": 142,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        2.044,
+        2.221,
+        -4.007
+      ],
+      "plddt": 95.68,
+      "occupancy": 1
+    },
+    {
+      "serial": 143,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "C",
+      "element": "C",
+      "position": [
+        2.836,
+        1.087,
+        -4.667
+      ],
+      "plddt": 95.99,
+      "occupancy": 1
+    },
+    {
+      "serial": 144,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "O",
+      "element": "O",
+      "position": [
+        3.361,
+        1.271,
+        -5.764
+      ],
+      "plddt": 95.32,
+      "occupancy": 1
+    },
+    {
+      "serial": 145,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        2.838,
+        2.891,
+        -2.882
+      ],
+      "plddt": 95.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 146,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        4.148,
+        3.478,
+        -3.362
+      ],
+      "plddt": 89.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 147,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CD1",
+      "element": "C",
+      "position": [
+        5.345,
+        2.758,
+        -3.207
+      ],
+      "plddt": 85.71,
+      "occupancy": 1
+    },
+    {
+      "serial": 148,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CD2",
+      "element": "C",
+      "position": [
+        4.161,
+        4.724,
+        -4.001
+      ],
+      "plddt": 85.94,
+      "occupancy": 1
+    },
+    {
+      "serial": 149,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CE1",
+      "element": "C",
+      "position": [
+        6.552,
+        3.284,
+        -3.692
+      ],
+      "plddt": 82.82,
+      "occupancy": 1
+    },
+    {
+      "serial": 150,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CE2",
+      "element": "C",
+      "position": [
+        5.366,
+        5.252,
+        -4.49
+      ],
+      "plddt": 84.29,
+      "occupancy": 1
+    },
+    {
+      "serial": 151,
+      "index": 18,
+      "aminoAcid": "F",
+      "residueName": "PHE",
+      "name": "CZ",
+      "element": "C",
+      "position": [
+        6.559,
+        4.532,
+        -4.333
+      ],
+      "plddt": 82,
+      "occupancy": 1
+    },
+    {
+      "serial": 152,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "N",
+      "element": "N",
+      "position": [
+        2.881,
+        -0.091,
+        -4.039
+      ],
+      "plddt": 95.76,
+      "occupancy": 1
+    },
+    {
+      "serial": 153,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        3.595,
+        -1.265,
+        -4.558
+      ],
+      "plddt": 95.54,
+      "occupancy": 1
+    },
+    {
+      "serial": 154,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "C",
+      "element": "C",
+      "position": [
+        2.986,
+        -1.759,
+        -5.873
+      ],
+      "plddt": 95.31,
+      "occupancy": 1
+    },
+    {
+      "serial": 155,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "O",
+      "element": "O",
+      "position": [
+        3.722,
+        -1.979,
+        -6.832
+      ],
+      "plddt": 95.14,
+      "occupancy": 1
+    },
+    {
+      "serial": 156,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        3.606,
+        -2.395,
+        -3.518
+      ],
+      "plddt": 94.6,
+      "occupancy": 1
+    },
+    {
+      "serial": 157,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "OG1",
+      "element": "O",
+      "position": [
+        4.172,
+        -1.925,
+        -2.311
+      ],
+      "plddt": 88.56,
+      "occupancy": 1
+    },
+    {
+      "serial": 158,
+      "index": 19,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        4.442,
+        -3.591,
+        -3.969
+      ],
+      "plddt": 86.35,
+      "occupancy": 1
+    },
+    {
+      "serial": 159,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        1.665,
+        -1.861,
+        -5.953
+      ],
+      "plddt": 95.59,
+      "occupancy": 1
+    },
+    {
+      "serial": 160,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        0.958,
+        -2.207,
+        -7.194
+      ],
+      "plddt": 95.37,
+      "occupancy": 1
+    },
+    {
+      "serial": 161,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        1.299,
+        -1.212,
+        -8.311
+      ],
+      "plddt": 95.64,
+      "occupancy": 1
+    },
+    {
+      "serial": 162,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        1.681,
+        -1.598,
+        -9.42
+      ],
+      "plddt": 94.22,
+      "occupancy": 1
+    },
+    {
+      "serial": 163,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        -0.559,
+        -2.214,
+        -6.943
+      ],
+      "plddt": 94.02,
+      "occupancy": 1
+    },
+    {
+      "serial": 164,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        -1.044,
+        -3.385,
+        -6.066
+      ],
+      "plddt": 80.79,
+      "occupancy": 1
+    },
+    {
+      "serial": 165,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -0.855,
+        -4.751,
+        -6.744
+      ],
+      "plddt": 78.46,
+      "occupancy": 1
+    },
+    {
+      "serial": 166,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        -0.342,
+        -5.666,
+        -6.068
+      ],
+      "plddt": 71.36,
+      "occupancy": 1
+    },
+    {
+      "serial": 167,
+      "index": 20,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        -1.237,
+        -4.862,
+        -7.929
+      ],
+      "plddt": 72.43,
+      "occupancy": 1
+    },
+    {
+      "serial": 168,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "N",
+      "element": "N",
+      "position": [
+        1.27,
+        0.082,
+        -8.012
+      ],
+      "plddt": 94.14,
+      "occupancy": 1
+    },
+    {
+      "serial": 169,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        1.59,
+        1.134,
+        -8.986
+      ],
+      "plddt": 94.33,
+      "occupancy": 1
+    },
+    {
+      "serial": 170,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "C",
+      "element": "C",
+      "position": [
+        3.026,
+        1.048,
+        -9.508
+      ],
+      "plddt": 94.73,
+      "occupancy": 1
+    },
+    {
+      "serial": 171,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "O",
+      "element": "O",
+      "position": [
+        3.244,
+        1.259,
+        -10.699
+      ],
+      "plddt": 93.13,
+      "occupancy": 1
+    },
+    {
+      "serial": 172,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        1.304,
+        2.496,
+        -8.343
+      ],
+      "plddt": 93.46,
+      "occupancy": 1
+    },
+    {
+      "serial": 173,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        1.523,
+        3.682,
+        -9.291
+      ],
+      "plddt": 82.55,
+      "occupancy": 1
+    },
+    {
+      "serial": 174,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        0.616,
+        3.564,
+        -10.511
+      ],
+      "plddt": 79.05,
+      "occupancy": 1
+    },
+    {
+      "serial": 175,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NE",
+      "element": "N",
+      "position": [
+        0.693,
+        4.759,
+        -11.359
+      ],
+      "plddt": 70.37,
+      "occupancy": 1
+    },
+    {
+      "serial": 176,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "CZ",
+      "element": "C",
+      "position": [
+        -0.031,
+        4.954,
+        -12.442
+      ],
+      "plddt": 65.03,
+      "occupancy": 1
+    },
+    {
+      "serial": 177,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH1",
+      "element": "N",
+      "position": [
+        -0.914,
+        4.078,
+        -12.846
+      ],
+      "plddt": 61.46,
+      "occupancy": 1
+    },
+    {
+      "serial": 178,
+      "index": 21,
+      "aminoAcid": "R",
+      "residueName": "ARG",
+      "name": "NH2",
+      "element": "N",
+      "position": [
+        0.121,
+        6.036,
+        -13.147
+      ],
+      "plddt": 54.29,
+      "occupancy": 1
+    },
+    {
+      "serial": 179,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "N",
+      "element": "N",
+      "position": [
+        3.995,
+        0.758,
+        -8.648
+      ],
+      "plddt": 94.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 180,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        5.389,
+        0.594,
+        -9.086
+      ],
+      "plddt": 94.4,
+      "occupancy": 1
+    },
+    {
+      "serial": 181,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "C",
+      "element": "C",
+      "position": [
+        5.569,
+        -0.674,
+        -9.914
+      ],
+      "plddt": 93.97,
+      "occupancy": 1
+    },
+    {
+      "serial": 182,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "O",
+      "element": "O",
+      "position": [
+        6.28,
+        -0.639,
+        -10.914
+      ],
+      "plddt": 93.33,
+      "occupancy": 1
+    },
+    {
+      "serial": 183,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        6.378,
+        0.602,
+        -7.913
+      ],
+      "plddt": 93.22,
+      "occupancy": 1
+    },
+    {
+      "serial": 184,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "OG1",
+      "element": "O",
+      "position": [
+        6.036,
+        -0.313,
+        -6.904
+      ],
+      "plddt": 87.5,
+      "occupancy": 1
+    },
+    {
+      "serial": 185,
+      "index": 22,
+      "aminoAcid": "T",
+      "residueName": "THR",
+      "name": "CG2",
+      "element": "C",
+      "position": [
+        6.444,
+        1.984,
+        -7.256
+      ],
+      "plddt": 84.1,
+      "occupancy": 1
+    },
+    {
+      "serial": 186,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "N",
+      "element": "N",
+      "position": [
+        4.885,
+        -1.763,
+        -9.567
+      ],
+      "plddt": 93.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 187,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        4.951,
+        -3.02,
+        -10.302
+      ],
+      "plddt": 93.41,
+      "occupancy": 1
+    },
+    {
+      "serial": 188,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "C",
+      "element": "C",
+      "position": [
+        4.365,
+        -2.891,
+        -11.715
+      ],
+      "plddt": 93.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 189,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "O",
+      "element": "O",
+      "position": [
+        4.94,
+        -3.411,
+        -12.669
+      ],
+      "plddt": 91.36,
+      "occupancy": 1
+    },
+    {
+      "serial": 190,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        4.231,
+        -4.106,
+        -9.495
+      ],
+      "plddt": 91.15,
+      "occupancy": 1
+    },
+    {
+      "serial": 191,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        4.497,
+        -5.488,
+        -10.034
+      ],
+      "plddt": 79.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 192,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "ND1",
+      "element": "N",
+      "position": [
+        5.721,
+        -6.114,
+        -10.027
+      ],
+      "plddt": 68.23,
+      "occupancy": 1
+    },
+    {
+      "serial": 193,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CD2",
+      "element": "C",
+      "position": [
+        3.608,
+        -6.339,
+        -10.62
+      ],
+      "plddt": 66.18,
+      "occupancy": 1
+    },
+    {
+      "serial": 194,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "CE1",
+      "element": "C",
+      "position": [
+        5.574,
+        -7.318,
+        -10.595
+      ],
+      "plddt": 66.09,
+      "occupancy": 1
+    },
+    {
+      "serial": 195,
+      "index": 23,
+      "aminoAcid": "H",
+      "residueName": "HIS",
+      "name": "NE2",
+      "element": "N",
+      "position": [
+        4.296,
+        -7.514,
+        -10.973
+      ],
+      "plddt": 66.9,
+      "occupancy": 1
+    },
+    {
+      "serial": 196,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        3.256,
+        -2.167,
+        -11.876
+      ],
+      "plddt": 93.93,
+      "occupancy": 1
+    },
+    {
+      "serial": 197,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        2.701,
+        -1.843,
+        -13.196
+      ],
+      "plddt": 93.78,
+      "occupancy": 1
+    },
+    {
+      "serial": 198,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        3.716,
+        -1.076,
+        -14.062
+      ],
+      "plddt": 93.3,
+      "occupancy": 1
+    },
+    {
+      "serial": 199,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        3.918,
+        -1.425,
+        -15.218
+      ],
+      "plddt": 91.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 200,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        1.421,
+        -1.006,
+        -13.046
+      ],
+      "plddt": 92.24,
+      "occupancy": 1
+    },
+    {
+      "serial": 201,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        0.213,
+        -1.805,
+        -12.535
+      ],
+      "plddt": 81.79,
+      "occupancy": 1
+    },
+    {
+      "serial": 202,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        -1.061,
+        -0.94,
+        -12.412
+      ],
+      "plddt": 77.27,
+      "occupancy": 1
+    },
+    {
+      "serial": 203,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        -2.159,
+        -1.526,
+        -12.379
+      ],
+      "plddt": 69.63,
+      "occupancy": 1
+    },
+    {
+      "serial": 204,
+      "index": 24,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        -0.952,
+        0.318,
+        -12.363
+      ],
+      "plddt": 70.79,
+      "occupancy": 1
+    },
+    {
+      "serial": 205,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "N",
+      "element": "N",
+      "position": [
+        4.391,
+        -0.075,
+        -13.504
+      ],
+      "plddt": 92.44,
+      "occupancy": 1
+    },
+    {
+      "serial": 206,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        5.371,
+        0.745,
+        -14.228
+      ],
+      "plddt": 91.8,
+      "occupancy": 1
+    },
+    {
+      "serial": 207,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "C",
+      "element": "C",
+      "position": [
+        6.641,
+        -0.021,
+        -14.641
+      ],
+      "plddt": 90.71,
+      "occupancy": 1
+    },
+    {
+      "serial": 208,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "O",
+      "element": "O",
+      "position": [
+        7.29,
+        0.374,
+        -15.607
+      ],
+      "plddt": 87.65,
+      "occupancy": 1
+    },
+    {
+      "serial": 209,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        5.767,
+        1.956,
+        -13.372
+      ],
+      "plddt": 91.29,
+      "occupancy": 1
+    },
+    {
+      "serial": 210,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        4.635,
+        2.988,
+        -13.241
+      ],
+      "plddt": 82.05,
+      "occupancy": 1
+    },
+    {
+      "serial": 211,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "SD",
+      "element": "S",
+      "position": [
+        5.044,
+        4.449,
+        -12.227
+      ],
+      "plddt": 74.49,
+      "occupancy": 1
+    },
+    {
+      "serial": 212,
+      "index": 25,
+      "aminoAcid": "M",
+      "residueName": "MET",
+      "name": "CE",
+      "element": "C",
+      "position": [
+        6.451,
+        5.122,
+        -13.164
+      ],
+      "plddt": 65.47,
+      "occupancy": 1
+    },
+    {
+      "serial": 213,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "N",
+      "element": "N",
+      "position": [
+        7.018,
+        -1.086,
+        -13.925
+      ],
+      "plddt": 91.04,
+      "occupancy": 1
+    },
+    {
+      "serial": 214,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        8.179,
+        -1.926,
+        -14.259
+      ],
+      "plddt": 90.56,
+      "occupancy": 1
+    },
+    {
+      "serial": 215,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "C",
+      "element": "C",
+      "position": [
+        7.873,
+        -2.968,
+        -15.352
+      ],
+      "plddt": 88.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 216,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "O",
+      "element": "O",
+      "position": [
+        8.805,
+        -3.504,
+        -15.956
+      ],
+      "plddt": 81.57,
+      "occupancy": 1
+    },
+    {
+      "serial": 217,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        8.699,
+        -2.622,
+        -12.992
+      ],
+      "plddt": 87.39,
+      "occupancy": 1
+    },
+    {
+      "serial": 218,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        9.434,
+        -1.656,
+        -12.044
+      ],
+      "plddt": 77.06,
+      "occupancy": 1
+    },
+    {
+      "serial": 219,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "CD",
+      "element": "C",
+      "position": [
+        10,
+        -2.374,
+        -10.811
+      ],
+      "plddt": 72.77,
+      "occupancy": 1
+    },
+    {
+      "serial": 220,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE1",
+      "element": "O",
+      "position": [
+        11.221,
+        -2.245,
+        -10.569
+      ],
+      "plddt": 66.85,
+      "occupancy": 1
+    },
+    {
+      "serial": 221,
+      "index": 26,
+      "aminoAcid": "E",
+      "residueName": "GLU",
+      "name": "OE2",
+      "element": "O",
+      "position": [
+        9.217,
+        -3.039,
+        -10.088
+      ],
+      "plddt": 67.09,
+      "occupancy": 1
+    },
+    {
+      "serial": 222,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "N",
+      "element": "N",
+      "position": [
+        6.589,
+        -3.272,
+        -15.596
+      ],
+      "plddt": 87.82,
+      "occupancy": 1
+    },
+    {
+      "serial": 223,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        6.143,
+        -4.296,
+        -16.545
+      ],
+      "plddt": 87.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 224,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "C",
+      "element": "C",
+      "position": [
+        5.558,
+        -3.722,
+        -17.854
+      ],
+      "plddt": 83.96,
+      "occupancy": 1
+    },
+    {
+      "serial": 225,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "O",
+      "element": "O",
+      "position": [
+        5.13,
+        -4.515,
+        -18.701
+      ],
+      "plddt": 78.24,
+      "occupancy": 1
+    },
+    {
+      "serial": 226,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        5.159,
+        -5.246,
+        -15.841
+      ],
+      "plddt": 82.11,
+      "occupancy": 1
+    },
+    {
+      "serial": 227,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        5.82,
+        -6.163,
+        -14.82
+      ],
+      "plddt": 73.71,
+      "occupancy": 1
+    },
+    {
+      "serial": 228,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "OD1",
+      "element": "O",
+      "position": [
+        6.551,
+        -7.091,
+        -15.13
+      ],
+      "plddt": 67.24,
+      "occupancy": 1
+    },
+    {
+      "serial": 229,
+      "index": 27,
+      "aminoAcid": "N",
+      "residueName": "ASN",
+      "name": "ND2",
+      "element": "N",
+      "position": [
+        5.543,
+        -5.957,
+        -13.558
+      ],
+      "plddt": 66.47,
+      "occupancy": 1
+    },
+    {
+      "serial": 230,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "N",
+      "element": "N",
+      "position": [
+        5.539,
+        -2.41,
+        -18.018
+      ],
+      "plddt": 87.34,
+      "occupancy": 1
+    },
+    {
+      "serial": 231,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CA",
+      "element": "C",
+      "position": [
+        5.1,
+        -1.71,
+        -19.242
+      ],
+      "plddt": 84.48,
+      "occupancy": 1
+    },
+    {
+      "serial": 232,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "C",
+      "element": "C",
+      "position": [
+        6.318,
+        -1.328,
+        -20.119
+      ],
+      "plddt": 78.55,
+      "occupancy": 1
+    },
+    {
+      "serial": 233,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "O",
+      "element": "O",
+      "position": [
+        6.236,
+        -1.488,
+        -21.355
+      ],
+      "plddt": 70.19,
+      "occupancy": 1
+    },
+    {
+      "serial": 234,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CB",
+      "element": "C",
+      "position": [
+        4.232,
+        -0.492,
+        -18.821
+      ],
+      "plddt": 76.58,
+      "occupancy": 1
+    },
+    {
+      "serial": 235,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "CG",
+      "element": "C",
+      "position": [
+        3.36,
+        0.137,
+        -19.926
+      ],
+      "plddt": 67.54,
+      "occupancy": 1
+    },
+    {
+      "serial": 236,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "OD1",
+      "element": "O",
+      "position": [
+        2.691,
+        -0.611,
+        -20.678
+      ],
+      "plddt": 65.11,
+      "occupancy": 1
+    },
+    {
+      "serial": 237,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "OD2",
+      "element": "O",
+      "position": [
+        3.269,
+        1.389,
+        -19.969
+      ],
+      "plddt": 66.21,
+      "occupancy": 1
+    },
+    {
+      "serial": 238,
+      "index": 28,
+      "aminoAcid": "D",
+      "residueName": "ASP",
+      "name": "OXT",
+      "element": "O",
+      "position": [
+        7.333,
+        -0.89,
+        -19.556
+      ],
+      "plddt": 63.24,
+      "occupancy": 1
+    }
+  ]
+}
